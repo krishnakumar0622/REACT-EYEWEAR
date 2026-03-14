@@ -1,0 +1,144 @@
+.aboutus{
+    height: 60vh;
+    width: 100%;
+    background-image: url(../assets/img/bgabout.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-size: cover;
+    margin-top: 2vh;
+
+    h2{
+        text-align: center;
+        padding-top:12vh;
+        font-size:12vh;
+        
+    }
+
+}
+.cont{
+    h2{
+      padding-top: 15vh;
+      padding-left: 20vh;
+      font-size:18px;
+      font-family: system-ui;
+    }
+    h3{
+        
+      padding-left: 20vh;
+      font-size:15vh;
+      padding-top: 2vh;
+
+
+    }
+    p{
+        padding-left: 120vh;
+        font-size: 20px;
+        font-family: system-ui;
+        color:grey;
+
+    }
+}
+.bg2{
+    margin-top: 10vh;
+    height: 550px;
+    width: 100%;
+    background-image: url(../assets/img/bgabout2.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-size: cover;
+}
+.cont2{
+    height: 120vh;
+    width: 100%;
+   
+    display: flex;
+    .img{
+        height: 100%;
+        width: 50%;
+        
+        h2{
+            font-size: 15vh;
+            padding-left: 20vh;
+            padding-top: 12vh;
+        }
+        img{
+            height: 500px;
+            width: 550px;
+            margin-left:20vh;
+        }
+
+    }
+    .para{
+         height: 100%;
+        width: 50%;
+      
+        .cont31{
+            /* height: 500px; */
+            width: 600px;
+            border:none;
+            margin: auto;
+        }
+
+        h2{
+             padding-top: 15vh;
+      padding-left: 10vh;
+      font-size:18px;
+      font-family: system-ui;
+            
+        }
+        h3{
+                   
+      padding-left: 10vh;
+      font-size:30px;
+      font-family: system-ui;
+      padding-top: 3vh;
+
+        }
+        p{
+            padding-left: 10vh;
+            padding-top: 3vh;
+            font-size: 20px;
+            line-height:5vh;
+            font-family: system-ui;
+            color: gray;
+
+        }
+
+
+    }
+
+}
+.cont4{
+    height: 400px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    /* background-color: red; */
+    .box1{
+        border:solid 1px rgba(128, 128, 128, 0.154);
+        height: 400px;
+        width: 500px;
+        .img{
+           margin-left: 25vh;
+           margin-top: 10vh;
+           
+        }
+        h1{
+            text-align: center;
+            font-family: system-ui;
+
+        }
+        p{
+            padding-left: 20vh;
+            line-height: 3vh;
+            font-family: system-ui;
+            font-size: 20px;
+            padding-top: 2vh;
+            font-weight: 400;
+
+        }
+        
+    }
+}

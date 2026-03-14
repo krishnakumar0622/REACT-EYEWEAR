@@ -1,0 +1,165 @@
+{
+  "eyewear": [
+    {
+      "id": "1",
+      "gender": "Men",
+      "brand": "Ray-Ban",
+      "model": "RB Metal Square",
+      "frameType": "Full Rim",
+      "material": "Metal",
+      "price": 2499,
+      "image": "https://websitedemos.net/eyewear-store-04/wp-content/uploads/sites/1121/2022/09/product-10-b-768x768.jpg"
+    },
+    {
+      "id": "2",
+      "gender": "Men",
+      "brand": "Lenskart",
+      "model": "Vincent Chase Classic",
+      "frameType": "Full Rim",
+      "material": "Acetate",
+      "price": 1599,
+      "image": "https://websitedemos.net/eyewear-store-04/wp-content/uploads/sites/1121/2022/09/product-12-b-768x768.jpg"
+    },
+    {
+      "id": "3",
+      "gender": "Men",
+      "brand": "Oakley",
+      "model": "Square Steel",
+      "frameType": "Half Rim",
+      "material": "Metal",
+      "price": 3299,
+      "image": "https://websitedemos.net/eyewear-store-04/wp-content/uploads/sites/1121/2022/09/product-02-b-768x768.jpg"
+    },
+    {
+      "id": "4",
+      "gender": "Men",
+      "brand": "Fastrack",
+      "model": "Urban Square",
+      "frameType": "Full Rim",
+      "material": "Plastic",
+      "price": 1299,
+      "image": "https://websitedemos.net/eyewear-store-04/wp-content/uploads/sites/1121/2022/09/product-03-b-768x768.jpg"
+    },
+    {
+      "id": "5",
+      "gender": "Men",
+      "brand": "Tommy Hilfiger",
+      "model": "TH Optical",
+      "frameType": "Full Rim",
+      "material": "Acetate",
+      "price": 2899,
+      "image": "https://websitedemos.net/eyewear-store-04/wp-content/uploads/sites/1121/2022/09/product-04-b-768x768.jpg"
+    },
+    {
+      "id": "6",
+      "gender": "Women",
+      "brand": "Lenskart",
+      "model": "Air Flex Round",
+      "frameType": "Full Rim",
+      "material": "TR90",
+      "price": 1699,
+      "image": "https://tse3.mm.bing.net/th/id/OIP.jq5EujybkIIDZVZAkPu4DAHaCl?pid=Api&P=0&h=180"
+    },
+    {
+      "id": "7",
+      "gender": "Women",
+      "brand": "Ray-Ban",
+      "model": "Optical Round",
+      "frameType": "Full Rim",
+      "material": "Metal",
+      "price": 2699,
+      "image": "https://tse1.mm.bing.net/th/id/OIP.sLuSy4EL2WBxv8uUlzWgPwHaEK?pid=Api&P=0&h=180"
+    },
+    {
+      "id": "8",
+      "gender": "Women",
+      "brand": "Vogue",
+      "model": "Cat Eye Classic",
+      "frameType": "Full Rim",
+      "material": "Acetate",
+      "price": 2199,
+      "image": "https://tse3.mm.bing.net/th/id/OIP.OM097z1Gh8_E-pu9pINJhAHaEK?pid=Api&P=0&h=180"
+    },
+    {
+      "id": "9",
+      "gender": "Women",
+      "brand": "Titan Eye+",
+      "model": "Elegant Oval",
+      "frameType": "Half Rim",
+      "material": "Metal",
+      "price": 1999,
+      "image": "https://images.specsavers.com/glasses-images/32834345-front-940x529.jpg"
+    },
+    {
+      "id": "10",
+      "gender": "Women",
+      "brand": "Fastrack",
+      "model": "Soft Square",
+      "frameType": "Full Rim",
+      "material": "Plastic",
+      "price": 1199,
+      "image": "https://cdn.shopify.com/s/files/1/0503/7857/1962/products/beyond-wh-5002-5-1_2400x1200_crop_center.jpg"
+    },
+    {
+      "id": "11",
+      "gender": "Men",
+      "brand": "Lenskart",
+      "model": "John Jacobs Rectangle",
+      "frameType": "Full Rim",
+      "material": "Acetate",
+      "price": 2999,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.qnOdAenOk1sG5bp16e2bXAHaHa?pid=Api&P=0&h=180"
+    },
+    {
+      "id": "12",
+      "gender": "Men",
+      "brand": "Titan Eye+",
+      "model": "Minimal Rectangle",
+      "frameType": "Half Rim",
+      "material": "Metal",
+      "price": 2199,
+      "image": "https://tse1.mm.bing.net/th/id/OIP.h3_SbIpZlfPQHKe0LhvGfQHaDt?pid=Api&P=0&h=180"
+    },
+    {
+      "id": "13",
+      "gender": "Women",
+      "brand": "Lenskart",
+      "model": "Vincent Chase Cat Eye",
+      "frameType": "Full Rim",
+      "material": "Acetate",
+      "price": 1899,
+      "image": "https://tse4.mm.bing.net/th/id/OIP.Uyg58GCk8jSkW0e-uwMX_AHaD_?pid=Api&P=0&h=180"
+    },
+    {
+      "id": "14",
+      "gender": "Women",
+      "brand": "Ray-Ban",
+      "model": "Square Optical",
+      "frameType": "Full Rim",
+      "material": "Plastic",
+      "price": 2599,
+      "image": "https://tse4.mm.bing.net/th/id/OIP.HS-Ug9TDqoOKA_VPu7Do4wHaHa?pid=Api&P=0&h=180"
+    },
+    {
+      "id": "15",
+      "gender": "Men",
+      "brand": "Fastrack",
+      "model": "Bold Rectangle",
+      "frameType": "Full Rim",
+      "material": "Plastic",
+      "price": 1399,
+      "image": "https://tse1.mm.bing.net/th/id/OIP.DhACdREveysiiOmZwwhUtgHaEJ?pid=Api&P=0&h=180"
+    },
+    {
+      "id": "16",
+      "gender": "Women",
+      "brand": "Titan Eye+",
+      "model": "Rose Gold Round",
+      "frameType": "Full Rim",
+      "material": "Metal",
+      "price": 2299,
+      "image": "https://tse3.mm.bing.net/th/id/OIP.fQcJ6oYdrKIagIT7v7tTUwHaEO?pid=Api&P=0&h=180"
+    }
+  ],
+  "cartitems": []
+}

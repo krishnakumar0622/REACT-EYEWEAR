@@ -1,0 +1,246 @@
+.home{
+    height: 110vh;
+    width: 100%;
+    background-image: url(../assets/img/bghome.jpeg);
+      background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-size: cover;
+    margin-top: 2vh;
+
+
+    .h1{
+        border: none;
+       
+        width: 600px;
+        padding-top: 25vh;
+        padding-left: 5vh;
+
+        h5{
+            font-family: system-ui;
+            padding-left: 2vh;
+
+        }
+        h1{
+            font-size: 12vh;
+            letter-spacing: .5vh;
+            padding-top: 5vh;
+        }
+        p{
+            font-size: 18px;
+            font-family: system-ui;
+            padding-top: 5vh;
+            color: gray;
+            padding-left: 1vh;
+        }
+        button{
+            border: solid 1px black;
+            height:50px;
+            width: 150px;
+            outline: none;
+            margin-top: 8vh;
+            background-color: transparent;
+            font-weight: 600;
+            font-size: 20px;
+            margin-left: 2vh;
+        }
+        button:hover{
+            background-color: black;
+            color: wheat;
+        }
+
+
+       
+    }
+    
+}
+.cont1{
+        height: 100vh;
+        width: 100%;
+       
+        display: flex;
+        justify-content:space-between;
+        margin-top: 5vh;
+        
+        .box1,.box2,.box3{
+            border:none;
+            height:750px;
+            width: 450px;
+          
+
+
+        }
+        .box1{
+            padding-left: 6vh;
+            h5{
+            font-family: system-ui;
+            padding-left: 2vh;
+            padding-top: 10vh;
+
+        }
+        h1{
+            font-size: 11vh;
+            font-family: system-ui;
+            letter-spacing: .5vh;
+            padding-top: 3vh;
+        }
+        p{
+            font-size: 18px;
+            font-family: system-ui;
+            padding-top: 5vh;
+            color: gray;
+            padding-left: 1vh;
+        }
+        button{
+            border: solid 1px black;
+            height:50px;
+            width: 150px;
+            outline: none;
+            margin-top: 8vh;
+            background-color: transparent;
+            font-weight: 600;
+            margin-left: 2vh;
+        }
+        button:hover{
+            background-color: black;
+            color: wheat;
+        }
+
+
+        }
+        .box2{
+            background-image: url(../assets/img/bghome1.jpeg);
+
+        }
+        .box3{
+            background-image: url(../assets/img/bghome2.jpeg);
+        }
+    }
+    .cont3{
+      
+       height: 90vh;
+        background-image: url(../assets/img/bghome4.jpeg);
+       
+           background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-size: cover;
+    padding-left: 10vh;
+     h1{
+            font-size: 8vh;
+            font-family: system-ui;
+            letter-spacing: .5vh;
+            padding-top: 3vh;
+            width: 500px;
+            padding-top: 25vh;
+        }
+        p{
+            font-size: 18px;
+            font-family: system-ui;
+            padding-top: 5vh;
+            color: gray;
+            padding-left: 1vh;
+            width: 500px;
+        }
+        button{
+            border: solid 1px black;
+            height:50px;
+            width: 150px;
+            outline: none;
+            margin-top: 8vh;
+            background-color: transparent;
+            font-weight: 600;
+            margin-left: 2vh;
+        }
+        button:hover{
+            background-color: black;
+            color: wheat;
+        }
+    }
+    .client-reviews{
+        h5{
+            padding-top:10vh;
+            text-align: center;
+            font-size: 25px;
+            font-family: system-ui;
+        }
+        h2{
+            text-align: center;
+            padding-top: 3vh;
+            font-size :10vh;
+            font-family: system-ui;
+        }
+        .rate{
+            
+            margin: 3vh 85vh;
+        }
+        p{
+            width: 300px;
+            text-align: center;
+            margin-left: 75vh;
+            font-size: 20px;
+            font-family: system-ui;
+            color: gray;
+
+        }
+       button{
+            border: solid 1px black;
+            height:50px;
+            width: 150px;
+            outline: none;
+            margin-top: 8vh;
+            background-color: transparent;
+            font-weight: 600;
+            margin-left: 85vh;
+        }
+        button:hover{
+            background-color: black;
+            color: wheat;
+        }
+    }
+    .cont5{
+        height: 80vh;
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+        margin-top: 10vh;
+        /* background-color: antiquewhite; */
+    .text{
+        border: none;
+        height: 600px;
+        width: 600px;
+        h1{
+            padding-left: 10vh;
+            padding-top: 20vh;
+            font-size: 5vh;
+            font-family: system-ui;
+        }
+        p{
+            padding-left: 10vh;
+            padding-top: 5vh;
+            font-family: system-ui;
+            font-size: 20px;
+        }
+          button{
+            border: solid 1px black;
+            height:50px;
+            width: 150px;
+            outline: none;
+            margin-top: 8vh;
+            background-color: transparent;
+            font-weight: 600;
+            margin-left: 10vh;
+        }
+        button:hover{
+            background-color: black;
+            color: wheat;
+        }
+
+    }
+    .imgbg{
+         border: none;
+        height: 600px;
+        width: 600px;
+        background-image: url(../assets/img/bghome5.jpeg);
+    }
+    }
